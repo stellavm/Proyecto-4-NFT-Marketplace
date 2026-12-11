@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>CSS proyecto 3 Coworking Space</title>
+  <title>CSS proyecto 4 NFT Marketplace </title>
   <link rel="stylesheet" href="css/style.css">
   <meta name="description" content="">
 
@@ -23,104 +23,85 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100..900;1,100..900&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Belgrano&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  
 </head>
 
 <body>
   <div class="container">
-    <header class="header">
-      <a href="#" class="logo">
-        <img src="img/Cozy Corner-logo.svg" alt="logo compañía">
-      </a>
+  <header class="header">
+    <a href="#" class="header-logo">
+     <img src="img/Artzie-logo.svg" alt="logotipo pagina">
+   </a>
+   <nav class="principal-nav">
+    <ul>
+      <li><a href="">Market</a></li>
+      <li><a href="">How is works</a></li>
+      <li><a href="">Gallery</a></li>
+      <li><a href="">About</a></li>
+   </ul>
+   </nav>
 
-      <nav class="menuPrincipal">
-        <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">About</a></li>
-          <li><a href="#">Feature</a></li>
-          <li><a href="#">Blog</a></li>
-          <li><a href="#">More</a></li>
-        </ul>
-      </nav>
+   <aside class="login">
+    <ul>
+      <li><a href="#">Sing Up</a></li>
+      <li><a class="btn" href="#">Sing In</a></li>
+    </ul>
+   </aside>
+  </header>
 
-      <aside class="login">
-        <ul>
-          <li>
-            <a href="#">
-              <img src="img/Vector-lupa.svg" alt="lupa buscador">
-            </a>
-          </li>
+<main>
+  <section class="hero">
+<h1>The <span class="circle-word">largest</span> NFT market
+  with exceptional items on the bid</h1>    
+<p class="hero-subtitle">Collectible and non-fungible tokens in your hands</p>
 
-          <li>
-            <a class="link" href="#">Sign in</a>
-          </li>
+    <div class="hero-buttons">
+      <a class="btn" href="">Explore</a>
+      <a class="lm" href="">Lear More <img src="img/Arrow.svg" alt=""></a>
+    </div>
+ </section>
 
-          <li>
-            <a class="Button" href="#">Sign up</a>
-          </li>
-        </ul>
-      </aside>
-    </header>
+ <section class="featured">
+  <h2 class="featured-title">Featured Artwork</h2>
+  <div class="featured-imgs">
+    <img width="400" src="img/placeholder-1-azul.png" alt="">
+    <img width="400" src="img/placeholder-2-rosa.png" alt="">
+  </div>
+</section>
 
-    <section class="hero">
-      
-      <div class="hero-content">
-        <div class="hero-header">
-          <h1>
-            Find your comfort working zone with Cozy Corner</h1>
-
-          <p>
-            Change your work environment by using a co-working place,
-            to meet new people and gain a new network.</p>
-        </div>
-
-        <div class="hero-list">
-          <article>
-            <p>Virtual Office Setup</p>
-          </article>
-
-          <article>
-            <p>Space for Event</p>
-          </article>
-
-          <article>
-            <p>Open Workspace</p>
-          </article>
-
-          <article>
-            <p>Chill Out Zone</p>
-          </article>
+<section class="nft">
+  <div class="nft-imagen"> <img src="img/imagenredonda-derecha.png" alt=""></div>
+ 
+  <div class="nft-data">
+    <div class="nft-header">
+      <div class="nft-owner">
+        <img width="50" src="img/fotoperfil.png" alt="">
+        <div class="owmer-data">
+          <p class="username">@samanthaw</p>
+          <p class="ntf-name">Artwork #01</p>
         </div>
       </div>
-    </section>
+      <div class="nft-price">
+        <p class="nft-price-current">Current Bid</p>
+        <p class="nft-price-number">1.00 ETH</p>
+      </div>
+    </div>
+    <div class="nft-buttons">
+      <a class="btn" href="">Bid Now</a>
+      <a class="btn" href="">View Artwork</a>
+    </div>
+</div>
 
+   <div class="nft-numbers">
+      <div><span class="nft-number">50k+</span>Artwork</div>
+      <div> <span class="nft-number">30k+</span>Artist</div>
+      <div><span class="nft-number">20k+</span>Auction</div>
+    </div>
+</section>
+</main>
+</div>
 
-    <section class="coworking-info">
-      <article>
-        <img src="img/Location-icone.svg" alt="">
-        <h3>20+ Location</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-      </article>
-
-      <article>
-        <img src="img/Room.svg" alt="">
-        <h3>324 Rooms Available</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-      </article>
-
-      <article>
-        <img src="img/wifi.svg" alt="">
-        <h3>100% Internet Connected</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-      </article>
-
-
-    </section>
-
-  </div>
 </body>
 
 </html>

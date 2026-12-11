@@ -1,440 +1,260 @@
-/*! HTML5 Boilerplate v9.0.1 | MIT License | https://html5boilerplate.com/ */
-
-/* main.css 3.0.0 | MIT License | https://github.com/h5bp/main.css#readme */
-/*
- * What follows is the result of much research on cross-browser styling.
- * Credit left inline and big thanks to Nicolas Gallagher, Jonathan Neal,
- * Kroc Camen, and the H5BP dev community and team.
- */
-
-/* ==========================================================================
-   Base styles: opinionated defaults
-   ========================================================================== */
-
-html {
-  color: #222;
-  font-size: 1em;
-  line-height: 1.4;
-}
-
-/*
- * Remove text-shadow in selection highlight:
- * https://twitter.com/miketaylr/status/12228805301
- *
- * Customize the background color to match your design.
- */
-
-::-moz-selection {
-  background: #b3d4fc;
-  text-shadow: none;
-}
-
-::selection {
-  background: #b3d4fc;
-  text-shadow: none;
-}
-
-/*
- * A better looking default horizontal rule
- */
-
-hr {
-  display: block;
-  height: 1px;
-  border: 0;
-  border-top: 1px solid #ccc;
-  margin: 1em 0;
-  padding: 0;
-}
-
-/*
- * Remove the gap between audio, canvas, iframes,
- * images, videos and the bottom of their containers:
- * https://github.com/h5bp/html5-boilerplate/issues/440
- */
-
-audio,
-canvas,
-iframe,
-img,
-svg,
-video {
-  vertical-align: middle;
-}
-
-/*
- * Remove default fieldset styles.
- */
-
-fieldset {
-  border: 0;
+* {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
-
-/*
- * Allow only vertical resizing of textareas.
- */
-
-textarea {
-  resize: vertical;
-}
-
-/* ==========================================================================
-   Author's custom styles
-   ========================================================================== */
-
-/* ==========================================================================
-   Helper classes
-   ========================================================================== */
-
-/*
- * Hide visually and from screen readers
- */
-
-.hidden,
-[hidden] {
-  display: none !important;
-}
-
-/*
- * Hide only visually, but have it available for screen readers:
- * https://snook.ca/archives/html_and_css/hiding-content-for-accessibility
- *
- * 1. For long content, line feeds are not interpreted as spaces and small width
- *    causes content to wrap 1 word per line:
- *    https://medium.com/@jessebeach/beware-smushed-off-screen-accessible-text-5952a4c2cbfe
- */
-
-.visually-hidden {
-  border: 0;
-  clip: rect(0, 0, 0, 0);
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  padding: 0;
-  position: absolute;
-  white-space: nowrap;
-  width: 1px;
-  /* 1 */
-}
-
-/*
- * Extends the .visually-hidden class to allow the element
- * to be focusable when navigated to via the keyboard:
- * https://www.drupal.org/node/897638
- */
-
-.visually-hidden.focusable:active,
-.visually-hidden.focusable:focus {
-  clip: auto;
-  height: auto;
-  margin: 0;
-  overflow: visible;
-  position: static;
-  white-space: inherit;
-  width: auto;
-}
-
-/*
- * Hide visually and from screen readers, but maintain layout
- */
-
-.invisible {
-  visibility: hidden;
-}
-
-/*
- * Clearfix: contain floats
- *
- * The use of `table` rather than `block` is only necessary if using
- * `::before` to contain the top-margins of child elements.
- */
-
-.clearfix::before,
-.clearfix::after {
-  content: "";
-  display: table;
-}
-
-.clearfix::after {
-  clear: both;
-}
-
-/* ==========================================================================
-   EXAMPLE Media Queries for Responsive Design.
-   These examples override the primary ('mobile first') styles.
-   Modify as content requires.
-   ========================================================================== */
-
-@media only screen and (min-width: 35em) {
-  /* Style adjustments for viewports that meet the condition */
-}
-
-@media print,
-  (min-resolution: 1.25dppx),
-  (min-resolution: 120dpi) {
-  /* Style adjustments for high resolution devices */
-}
-
-/* ==========================================================================
-   Print styles.
-   Inlined to avoid the additional HTTP request:
-   https://www.phpied.com/delay-loading-your-print-css/
-   ========================================================================== */
-
-@media print {
-  *,
-  *::before,
-  *::after {
-    background: #fff !important;
-    color: #000 !important;
-    /* Black prints faster */
-    box-shadow: none !important;
-    text-shadow: none !important;
-  }
-
-  a,
-  a:visited {
-    text-decoration: underline;
-  }
-
-  a[href]::after {
-    content: " (" attr(href) ")";
-  }
-
-  abbr[title]::after {
-    content: " (" attr(title) ")";
-  }
-
-  /*
-   * Don't show links that are fragment identifiers,
-   * or use the `javascript:` pseudo protocol
-   */
-  a[href^="#"]::after,
-  a[href^="javascript:"]::after {
-    content: "";
-  }
-
-  pre {
-    white-space: pre-wrap !important;
-  }
-
-  pre,
-  blockquote {
-    border: 1px solid #999;
-    page-break-inside: avoid;
-  }
-
-  tr,
-  img {
-    page-break-inside: avoid;
-  }
-
-  p,
-  h2,
-  h3 {
-    orphans: 3;
-    widows: 3;
-  }
-
-  h2,
-  h3 {
-    page-break-after: avoid;
-  }
-}
-
-/** Aqui empieza el proyecto*/
-
-/**variables colo
-#9B9A78 dark green
-#313131 black nav/h1/20+
-#909090 p/p-categories*/
-
-:root {
-  --primary-font: "Poppins", sans-serif;
-  --secundary-font: "Playfair Display", serif;
-  --darkgreen: #9B9A78;
-  --black: #313131;
-  --categories: #909090;
-  --max-width-page: 1400px;
-
-}
-
 
 body {
-  margin: 0;
-  padding: 0;
-  font-family: var(--primary-font);
+  font-family: "Poppins", sans-serif;
+  position: relative;
+  min-height: 100vh;
+}
 
+body::before {
+  content: "";
+  width: 42%;
+  background-color: #2E2F38;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  z-index: -1;
 }
 
 .container {
+  max-width: 1200px;
   margin-left: auto;
   margin-right: auto;
-  max-width: var(--max-width-page);
-  padding-left: 16px;
-  padding-right: 16px;
-  box-sizing: border-box;
+  padding-left: 1rem;
+  padding-right: 1rem;
 }
 
-header.header {
+header {
+  padding-top: 20px;
+  padding-bottom: 20px;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  padding-top: 3%;
-  padding-bottom: 2%;
+  margin-bottom: 30px;
 }
 
- .menuPrincipal ul{
-  padding: 0;
-  margin: 0;
+.principal-nav {
+  margin-left: 130px;
+}
+.principal-nav ul {
   list-style: none;
   display: flex;
-  gap: 50px;
+  gap: 46px;
 }
-
-.menuPrincipal a{
-  color: var(--black);
+.principal-nav ul a {
   text-decoration: none;
+  color: #2E2F38;
 }
 
-
-.login ul {
-  padding: 0;
-  margin: 0;
-  list-style: none;
-  display: flex;
-  gap: 50px;
-  align-items: center;
-}
-
-.login a{
-  color: var(--black);
-  text-decoration: none;
-}
-
-a.Button {
-  display: inline-block;
-  background-color: var(--darkgreen);
-  color: white;
-  padding: 14px 20px;
-}
-
-section.hero {
-  display: flex;
-  justify-content: flex-end;
-  background-image: url('../img/imagen-principal/Placeholder-1.png');
-  background-repeat: no-repeat;
-  background-size: 60%;
-  padding-top: 60px;
-  padding-bottom: 60px;
-}
-
-
-.hero-content {
-  width: 50%;
-  box-sizing: border-box;
-}
-
-.hero-header {
-background: rgba(255, 255, 255, 0.70);
-  backdrop-filter: blur(8px);
-  padding: 35px;
-
-}
-
-.hero h1 {
-  font-family: var(--secundary-font);
-  font-size: 48px;
-  line-height: 50px;
-  max-width: 500px;
-  margin: 0;
-  position: relative;
-}
-
-.hero h1::before{
-  content: '';
-  background-color: var(--darkgreen);
-  height: 8px;
-  width: 72px;
-  position: absolute;
-  right: -10px;
-  top: 25px;
-}
-
-.hero p {
-  font-family: var(--primary-font);
-  font-size: 18px;
-  font-weight: 300;
-  color: var(--darkgreen);
-  
-}
-
-
-
-.hero-list  {
-  padding: 0;
-  margin: 0;
-  list-style: none;
-  width: 60%;
+.login {
   margin-left: auto;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
-  line-height: 15px;
-  
-
+  padding-left: 40px;
+}
+.login ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+.login ul a {
+  color: white;
+}
+.login .btn {
+  display: inline-block;
+  background-color: #FA504D;
+  padding: 8px 30px;
+  color: white;
+}
+.login .btn:hover {
+  background-color: rgb(218.8524590164, 9.8360655738, 6.1475409836);
 }
 
+main {
+  display: grid;
+  grid-template-columns: 65% 40%;
+}
 
- .hero-list p {
-  color: var(--black);
-  padding-left: 30px;
-  background-image: url('../img/Check.svg');
-  background-repeat: no-repeat;
-  background-position: left center;
-  background-size: 15px;
-
- }
-
- .coworking-info {
+.hero {
+  grid-column: 1/span 1;
+  margin-bottom: 70px;
+  padding-top: 60px;
+}
+.hero h1 {
+  font-family: "Belgrano", serif;
+  font-size: 60px;
+  line-height: 65px;
+  font-weight: 400;
+  padding-right: 55px;
+  margin-bottom: 30px;
+}
+.hero-subtitle {
+  color: #8E8E8E;
+  font-size: 20px;
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+.hero-buttons {
   display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.hero-buttons a.btn {
+  display: inline-block;
+  background-color: #FA504D;
+  padding: 8px 30px;
+  color: white;
+}
+.hero-buttons a.btn:hover {
+  background-color: rgb(218.8524590164, 9.8360655738, 6.1475409836);
+}
+.hero-buttons a.btn {
+  padding: 12px 60px;
+}
+.hero-buttons a.lm {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 300;
+  color: #2E2F38;
+  text-decoration: none;
+}
+
+.featured {
+  grid-column: 1/span 1;
+}
+.featured-title {
+  font-family: "Belgrano", serif;
+  margin-bottom: 20px;
+}
+.featured-imgs {
+  display: flex;
+  gap: 30px;
+}
+.featured-imgs img {
+  width: 40%;
+  border: 1px solid #2E2F38;
+  padding: 4px;
+}
+
+.nft {
+  grid-column: 2/span 1;
+  grid-row: 1/span 2;
+  margin-left: 50px;
+  margin-bottom: 20px;
+}
+.nft-imagen img {
+  max-width: 100%;
+  border-radius: 1px solid #8E8E8E;
+}
+.nft-data {
+  background-color: white;
+  width: 115%;
+  margin-top: -50px;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  margin-bottom: 40px;
+}
+.nft-header {
+  display: flex;
+  gap: 195px;
+  align-items: center;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  padding-top: 20px;
+  padding-left: 15px;
+  border-bottom: 1px solid black;
+}
+.nft-owner {
+  display: flex;
+}
+.nft-owner-data {
+  margin-left: 20px;
+  display: flex;
+  flex-direction: column;
   justify-content: space-between;
-  gap: 224px;
-  padding-left: 96px;
-  padding-right: 96px;
+}
 
- }.coworking-info img {
-  width: 60px;
-  margin-bottom: 10px;
- }
+.username {
+  color: #8E8E8E;
+  font-weight: 300;
+}
 
- .coworking-info h3 {
-  font-family: var(--primary-font);
-  margin: 0;
-  font-size: 18px;
-  font-weight: 400px;
-  margin-bottom: 10px;
- }
+.ntf-name {
+  font-weight: bold;
+}
 
- .coworking-info p {
-  font-family: var(--primary-font);
-  font-size: 18px;
-  color: var(--darkgreen);
-  font-weight: 300px;
-  margin: 0;
- }
+.nft-price {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
 
+.nft-price-current {
+  color: #8E8E8E;
+  font-size: 12px;
+  font-weight: 300;
+}
 
+.nft-price-number {
+  font-weight: bold;
+  font-size: 20px;
+}
 
- 
-  
- 
+.nft-buttons {
+  gap: 100px;
+  display: flex;
+  padding-left: 40px;
+  padding-bottom: 20PX;
+}
+.nft-buttons .btn {
+  display: inline-block;
+  background-color: #FA504D;
+  padding: 8px 30px;
+  color: white;
+}
+.nft-buttons .btn:hover {
+  background-color: rgb(218.8524590164, 9.8360655738, 6.1475409836);
+}
+.nft-buttons a:last-child {
+  background-color: white;
+  color: red;
+}
 
+.nft-numbers {
+  display: flex;
+  color: white;
+  justify-content: space-between;
+  align-items: center;
+}
 
+.nft-number {
+  color: red;
+  font-size: 20px;
+  padding-right: 10px;
+  padding-top: 12px;
+  font-weight: 500;
+}
 
-
-
-
-
+.circle-word {
+  position: relative;
+  display: inline-block;
+}
+.circle-word::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 70px;
+  background-image: url("../img/Vector-rojo-letras.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}/*# sourceMappingURL=style.css.map */

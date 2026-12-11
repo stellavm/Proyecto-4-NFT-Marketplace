@@ -1,0 +1,289 @@
+$gris-bg: #2E2F38;
+$font-title: "Belgrano", serif;
+$font-normal: "Poppins", sans-serif;
+$red:  #FA504D;
+$grey-ligth: #8E8E8E;
+
+
+
+@mixin button() {
+    display: inline-block;
+    background-color:$red ;
+    padding: 8px 30px;
+    color: white;
+    &:hover {
+        background-color: darken($red, 20%);
+    }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: $font-normal;
+    position: relative;
+    min-height: 100vh;
+}
+
+body::before{
+  content: '';
+  width: 42%;
+  background-color: #2E2F38;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  z-index: -1;
+}
+
+.container {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+header {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.principal-nav {
+    margin-left: 130px;
+    ul{
+    list-style: none;
+    display: flex;
+    gap: 46px;
+    a {
+        text-decoration: none;
+        color: $gris-bg;
+    }
+
+    }
+}
+
+.login {
+    margin-left: auto;
+    padding-left: 40px;
+    ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    a{
+    color: white;
+    }
+    }
+    .btn {
+        @include button();
+    }
+}
+
+main {
+    display: grid;
+    grid-template-columns: 65% 40%;
+}
+
+.hero {
+    grid-column: 1 / span 1;
+    margin-bottom: 70px;
+    padding-top: 60px;
+
+    h1 {
+        font-family: $font-title;
+        font-size: 60px;
+        line-height: 65px;
+        font-weight: 400;
+        padding-right: 55px;
+        margin-bottom: 30px;
+    }
+    &-subtitle {
+        color:$grey-ligth;
+        font-size: 20px;
+        font-weight: 300;
+        margin-bottom: 20px;
+    }
+    &-buttons {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+
+        a.btn {
+            @include button();
+            padding: 12px 60px;
+        }
+        a.lm {
+             display: inline-flex;
+             align-items: center;
+             gap: 12px;
+            font-weight: 300;
+            color: $gris-bg;
+            text-decoration: none;
+        }
+    }
+}
+
+
+.featured {
+    grid-column: 1 / span 1;
+&-title {
+    font-family: $font-title;
+    margin-bottom: 20px;
+}
+&-imgs {
+    display: flex;
+    gap: 30px;
+    img {
+        width: 40%;
+        border: 1px solid $gris-bg;
+        padding: 4px;
+
+
+    }
+  }
+}
+
+.nft {
+    grid-column: 2 / span 1;
+    grid-row: 1 / span 2;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    
+
+    &-imagen {
+        img {
+            max-width: 100%;
+            border-radius: 1px solid $grey-ligth;
+        }
+    }
+
+    &-data {
+        background-color: white;
+        width: 115%;
+        margin-top:-50px;
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 2;
+        margin-bottom: 40px;
+    }
+     &-header {
+       display: flex;
+       gap: 195px;
+       align-items: center;
+       padding-bottom: 20px;
+       margin-bottom: 20px;
+       padding-top: 20px;
+       padding-left: 15px;
+       border-bottom: 1px solid black;
+     
+}
+
+     &-owner {
+       display: flex;
+       img {
+
+       }
+       
+        &-data {
+        margin-left: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+       }
+}
+}
+
+.username {
+    color: $grey-ligth;
+    font-weight: 300;
+}
+
+.ntf-name {
+   font-weight: bold; 
+}
+
+.nft-price {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.nft-price-current {
+  color: $grey-ligth;
+  font-size: 12px;
+  font-weight: 300;
+}
+
+.nft-price-number {
+    font-weight: bold;
+    font-size: 20px;
+
+}
+
+.nft-buttons {
+gap: 100px;
+display: flex;
+padding-left: 40px;
+padding-bottom: 20PX;
+
+
+
+    .btn {
+        @include button();
+       }
+
+        a:last-child {
+            background-color: white;
+            color: red;
+        }
+    } 
+    
+    .nft-numbers {
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+    .nft-number {
+        color: red;
+        font-size: 20px;
+        padding-right: 10px;
+        padding-top: 12px;
+        font-weight: 500;
+    } 
+
+    .circle-word {
+  position: relative;
+  display: inline-block;
+
+  &::before {
+    content: "";
+    position: absolute;
+
+    width: 500px;
+    height: 70px;
+
+    background-image: url("../img/Vector-rojo-letras.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+  }
+}
+
+        
+
